@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    background-color:cornflowerblue;
+}
+.container{
+    background-color: #fff;
+    width: 450px;
+    padding: 20px;
+    margin: 50px auto;
+    border-radius: 10px;
+    box-shadow: 0 20px 35px rgba(0,0,1,0.9);
+}
+form{
+    margin: 0 2rem;
+}
+.heading{
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    padding: 1.3rem;
+    margin-bottom: 0.4rem;
+}
+input{
+    color: inherit;
+    border: none;
+    border-bottom: 1px solid #757575;
+    width: 100%;
+    padding-left: 1.5rem;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.input_group{
+    padding: 1% 0;
+    position: relative;
+}
+.input_group i{
+    color: black;
+    position: absolute;
+    margin-top: 10px;
+}
+input:focus{
+    outline: transparent;
+    background-color: transparent;
+    border-bottom: 2px solid rgb(226, 65, 199);
+}
+input::placeholder{
+    color: #757575;
+}
+.recover{
+    text-align: right;
+    border-bottom: 1rem;
+    font-size: 1rem;
+}
+.recover a{
+    text-decoration: none;
+    color: rgba(125,125,235);
+    transition: 0.3s;
+}
+.recover a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+.btn{
+    color: white;
+    background-color: rgba(125,125,235);
+    padding: 8px 0;
+    font-size: 1.1rem;
+    width: 100%;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: black;
+}
+.or{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+.icon{
+    text-align: center;
+}
+.icon i{
+    color: rgba(125,125,235);
+    cursor: pointer;
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #dfe9f5;
+    font-size: 1.1rem;
+    margin: 0 15px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.icon i:hover{
+    background: black;
+    border: 2px solid rgba(125,125,235);
+}
+.links{
+    display: flex;
+    justify-content: space-around;
+    font-weight: bold;
+    margin-top: 0.9rem;
+    padding: 0 4rem;
+}
+button{
+    border: none;
+    outline: none;
+    font-weight: bold;
+    font-size: 1em;
+    background-color: transparent;
+    color: rgba(125,125,235);
+    transition: 0.3s;
+    cursor: pointer;
+}
+button:hover{
+    color: blue;
+    text-decoration: underline;
+}
